@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola, soc en Joel
 
-<!--
-**joelaraque07/joelaraque07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio **ASIX** (Administració de Sistemes Informàtics en Xarxa). M’interessen les xarxes, l’administració de sistemes i el desenvolupament web.
 
-Here are some ideas to get you started:
+## Coneixements i tecnologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Programació:** estic aprenent Python.
+- **Desenvolupament web:** he fet pràctiques amb HTML, CSS i Bootstrap. Ara estic aprenent Markdown.
+- **Sistemes:** he treballat amb Windows i Linux.
+- **Xarxes i eines:** faig pràctiques amb Cisco Packet Tracer i utilitzo Visual Studio Code.
+
+## Objectiu
+
+Vull continuar aprenent a configurar xarxes i administrar sistemes, i aplicar-ho en projectes pràctics.
